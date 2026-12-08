@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmacist Dashboard - CMS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Clinical Management System</h1>
+        <p>Pharmacist Dashboard</p>
+    </header>
+
+    <!-- Dashboard Layout -->
+    <div class="pharmacist-layout">
+
+        <!-- Sidebar -->
+        <aside class="pharmacist-sidebar">
+
+            <h2>Pharmacy</h2>
+
+            <nav>
+                <a href="#" class="active" data-section="pharmacist-dashboard">
+                    Dashboard
+                </a>
+
+                <a href="#" data-section="medicine-inventory">
+                    Medicine Inventory
+                </a>
+
+                <a href="#">
+                    Dispense Medicines
+                </a>
+
+                <a href="#">
+                    Stock Alerts
+                </a>
+            </nav>
+
+            <a href="#" class="logout-link" id="logoutBtn">
+                Logout
+            </a>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="pharmacist-main">
+
+            <!-- Dashboard Section -->
+            <section id="pharmacist-dashboard">
+
+                <div class="pharmacist-heading">
+                    <h2>Welcome, Pharmacist!</h2>
+                    <p>Manage medicines and pharmacy activities here.</p>
+                </div>
+
+                <!-- Overview Cards -->
+                <section class="pharmacist-overview-cards">
+
+                    <div class="pharmacist-overview-card">
+                        <h3>Total Medicines</h3>
+                        <p>120</p>
+                    </div>
+
+                    <div class="pharmacist-overview-card">
+                        <h3>Available Stock</h3>
+                        <p>95</p>
+                    </div>
+
+                    <div class="pharmacist-overview-card">
+                        <h3>Low Stock Medicines</h3>
+                        <p>8</p>
+                    </div>
+
+                </section>
+
+            </section>
+
+            <!-- Medicine Inventory Section -->
+            <section class="medicine-inventory" id="medicine-inventory" hidden>
+
+                <h2>Medicine Inventory</h2>
+                <p>View available medicines and stock details here.</p>
+
+                <table class="medicine-table">
+
+                    <thead>
+                        <tr>
+                            <th>Medicine Name</th>
+                            <th>Category</th>
+                            <th>Quantity</th>
+                            <th>Expiry Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Paracetamol</td>
+                            <td>Tablet</td>
+                            <td>150</td>
+                            <td>12-2027</td>
+                            <td>Available</td>
+                        </tr>
+
+                        <tr>
+                            <td>Amoxicillin</td>
+                            <td>Capsule</td>
+                            <td>10</td>
+                            <td>06-2027</td>
+                            <td>Low Stock</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cetirizine</td>
+                            <td>Tablet</td>
+                            <td>80</td>
+                            <td>03-2028</td>
+                            <td>Available</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/pharmacist.js"></script>
+
+</body>
+</html>

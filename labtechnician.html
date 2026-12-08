@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Technician Dashboard - CMS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Clinical Management System</h1>
+        <p>Lab Technician Dashboard</p>
+    </header>
+
+    <!-- Dashboard Layout -->
+    <div class="lab-layout">
+
+        <!-- Sidebar -->
+        <aside class="lab-sidebar">
+
+            <h2>Laboratory</h2>
+
+            <nav>
+                <a href="#" class="active" data-section="lab-dashboard">
+                    Dashboard
+                </a>
+
+                <a href="#" data-section="lab-requests">
+                    Lab Requests
+                </a>
+
+                <a href="#">
+                    Test Reports
+                </a>
+
+                <a href="#">
+                    Patient Records
+                </a>
+            </nav>
+
+            <a href="#" class="logout-link" id="logoutBtn">
+                Logout
+            </a>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="lab-main">
+
+            <!-- Dashboard Section -->
+            <section id="lab-dashboard">
+
+                <div class="lab-heading">
+                    <h2>Welcome, Lab Technician!</h2>
+                    <p>Manage laboratory tests and patient reports here.</p>
+                </div>
+
+                <!-- Overview Cards -->
+                <section class="lab-overview-cards">
+
+                    <div class="lab-overview-card">
+                        <h3>Total Lab Requests</h3>
+                        <p>45</p>
+                    </div>
+
+                    <div class="lab-overview-card">
+                        <h3>Pending Tests</h3>
+                        <p>12</p>
+                    </div>
+
+                    <div class="lab-overview-card">
+                        <h3>Completed Tests</h3>
+                        <p>33</p>
+                    </div>
+
+                </section>
+
+            </section>
+
+            <!-- Lab Requests Section -->
+            <section class="lab-requests" id="lab-requests" hidden>
+
+                <h2>Lab Requests</h2>
+                <p>View laboratory test requests here.</p>
+
+                <table class="lab-table">
+
+                    <thead>
+                        <tr>
+                            <th>Patient Name</th>
+                            <th>Test Name</th>
+                            <th>Request Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Arun Kumar</td>
+                            <td>Blood Test</td>
+                            <td>07-12-2026</td>
+                            <td>Pending</td>
+                        </tr>
+
+                        <tr>
+                            <td>Meera S</td>
+                            <td>Urine Test</td>
+                            <td>07-12-2026</td>
+                            <td>Completed</td>
+                        </tr>
+
+                        <tr>
+                            <td>Rahul K</td>
+                            <td>Blood Sugar Test</td>
+                            <td>07-12-2026</td>
+                            <td>Pending</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/labtechnician.js"></script>
+
+</body>
+</html>

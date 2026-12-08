@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Doctor Dashboard - CMS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Clinical Management System</h1>
+        <p>Doctor Dashboard</p>
+    </header>
+
+    <!-- Dashboard Layout -->
+    <div class="doctor-layout">
+
+        <!-- Sidebar -->
+        <aside class="doctor-sidebar">
+
+            <h2>Doctor Panel</h2>
+
+            <nav>
+
+                <a href="#"
+                   class="active"
+                   data-section="doctor-dashboard">
+                    Dashboard
+                </a>
+
+                <a href="#"
+                   data-section="patient-queue">
+                    Patient Queue
+                </a>
+
+                <a href="#">Patient Records</a>
+
+                <a href="#">Consultation</a>
+
+                <a href="#">Prescriptions</a>
+
+                <a href="#">Lab Requests</a>
+
+            </nav>
+
+            <a href="#" class="logout-link" id="logoutBtn">
+                Logout
+            </a>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="doctor-main">
+
+            <!-- Dashboard Section -->
+            <section id="doctor-dashboard">
+
+                <div class="doctor-heading">
+
+                    <h2>Welcome, Doctor!</h2>
+
+                    <p>Manage your patients and consultations here.</p>
+
+                </div>
+
+                <!-- Dashboard Overview Cards -->
+                <section class="doctor-overview-cards">
+
+                    <div class="doctor-overview-card">
+
+                        <h3>Total Patients</h3>
+
+                        <p>80</p>
+
+                    </div>
+
+
+                    <div class="doctor-overview-card">
+
+                        <h3>Today's Consultations</h3>
+
+                        <p>12</p>
+
+                    </div>
+
+
+                    <div class="doctor-overview-card">
+
+                        <h3>Pending Consultations</h3>
+
+                        <p>5</p>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+
+            <!-- Patient Queue Section -->
+            <section class="patient-queue"
+                     id="patient-queue"
+                     hidden>
+
+                <h2>Patient Queue</h2>
+
+                <p>Patients registered by the receptionist.</p>
+
+                <table class="patient-table">
+
+                    <thead>
+                        <tr>
+                            <th>Patient Name</th>
+                            <th>Age</th>
+                            <th>Gender</th>
+                            <th>Phone Number</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="doctorPatientList">
+
+                        <!-- Patient details will appear here -->
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="js/doctor.js"></script>
+
+</body>
+</html>

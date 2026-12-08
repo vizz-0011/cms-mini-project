@@ -1,0 +1,1432 @@
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #d7670c;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #d7670c;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    color: #fb2306;
+    font-size: 22px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0b0b0b;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #d7670c;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 350px;
+    background-color: #e7f0f2;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    color: #d7670c;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.login-btn {
+    display: inline-block;
+    background-color: #ba2616;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+}
+
+.login-btn:hover {
+    background-color: #e86107;
+}
+
+/* About Section */
+.about {
+    padding: 55px 8%;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.about h2 {
+    color: #d7670c;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+    overflow-wrap: break-word;
+}
+/* Features Section */
+.features {
+    color: #d7670c;
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.feature-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.feature-card h3 {
+    color: #d7670c;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color:#d7670c;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* Hamburger Menu */
+
+.menu-toggle {
+    display: none;
+    background-color: #d7670c;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Mobile View */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+        padding-top: 15px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+}
+
+
+
+
+
+
+
+/* Login Page */
+
+.login-section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+.login-container h1 {
+    text-align: center;
+    color: #d7670c;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.login-container h2 {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 25px;
+    color: #333333;
+}
+
+/* Form Labels */
+.login-container label {
+    display: block;
+    margin-bottom: 8px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+.login-container input,
+.login-container select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Login Button */
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 25px;
+    background-color: #d7670c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background-color: #ba570a;
+}
+
+/* Back to Home */
+.login-container a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #d7670c;
+    text-decoration: none;
+}
+
+
+
+/* Receptionist Dashboard Layout */
+
+.receptionist-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+
+.receptionist-sidebar {
+    width: 240px;
+    background-color: #333333;
+    color: white;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.receptionist-sidebar h2 {
+    margin-bottom: 30px;
+    padding-left: 10px;
+}
+
+.receptionist-sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.receptionist-sidebar nav a,
+.logout-link {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.receptionist-sidebar nav a:hover,
+.receptionist-sidebar nav a.active {
+    background-color: #d7670c;
+}
+
+.logout-link {
+    margin-top: auto;
+    background-color: #555555;
+}
+
+/* Main Content */
+
+.receptionist-main {
+    flex: 1;
+    padding: 35px;
+    background-color: #f5f5f5;
+}
+
+.dashboard-heading h2 {
+    margin-bottom: 10px;
+    color: #333333;
+}
+
+.dashboard-heading p {
+    color: #666666;
+}
+
+
+
+
+/* Dashboard Overview Cards */
+
+.overview-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    width: 100%;
+    max-width: none;
+    margin: 30px 0;
+    box-sizing: border-box;
+}
+
+/* Main Content */
+
+.receptionist-main {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+    background-color: #f5f5f5;
+    box-sizing: border-box;
+}
+
+.overview-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+.overview-card h3 {
+    font-size: 16px;
+    color: #555555;
+    margin-bottom: 15px;
+}
+
+.overview-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d7670c;
+}
+
+
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+    .overview-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+/* Register Patient Form */
+
+.register-patient {
+    margin-top: 40px;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+.register-patient h2 {
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+.register-patient p {
+    color: #666666;
+    margin-bottom: 20px;
+}
+
+.register-patient label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.register-patient input,
+.register-patient select,
+.register-patient textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.register-patient textarea {
+    min-height: 90px;
+}
+
+.register-patient button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #d7670c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.register-patient button:hover {
+    background-color: #ba570a;
+}
+
+
+
+/* ==================================
+   DOCTOR DASHBOARD
+================================== */
+
+/* Main Layout */
+
+.doctor-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+
+.doctor-sidebar {
+    width: 240px;
+    background-color: #26364a;
+    color: white;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+.doctor-sidebar h2 {
+    margin-bottom: 30px;
+    padding-left: 10px;
+}
+
+.doctor-sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.doctor-sidebar nav a,
+.doctor-sidebar .logout-link {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.doctor-sidebar nav a:hover,
+.doctor-sidebar nav a.active {
+    background-color: #2878c8;
+}
+
+.doctor-sidebar .logout-link {
+    margin-top: auto;
+    background-color: #40536a;
+}
+
+/* Main Content */
+
+.doctor-main {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+    background-color: #f4f6f9;
+    box-sizing: border-box;
+}
+
+/* Dashboard Heading */
+
+.doctor-heading h2 {
+    color: #26364a;
+    margin-bottom: 10px;
+}
+
+.doctor-heading p {
+    color: #666666;
+}
+
+/* ==================================
+   DOCTOR DASHBOARD OVERVIEW CARDS
+================================== */
+
+.doctor-overview-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.doctor-overview-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.doctor-overview-card h3 {
+    font-size: 16px;
+    color: #555555;
+    margin-bottom: 15px;
+}
+
+.doctor-overview-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2878c8;
+}
+
+/* ==================================
+   DOCTOR PATIENT QUEUE
+================================== */
+
+.patient-queue {
+    margin-top: 35px;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #e0e4e9;
+    border-radius: 8px;
+}
+
+.patient-queue h2 {
+    color: #26364a;
+    margin-bottom: 8px;
+}
+
+.patient-queue p {
+    color: #777777;
+    margin-bottom: 20px;
+}
+
+/* Patient Table */
+
+.patient-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.patient-table th {
+    background-color: #26364a;
+    color: white;
+    text-align: left;
+    padding: 14px;
+    font-size: 14px;
+}
+
+.patient-table td {
+    padding: 14px;
+    border-bottom: 1px solid #e5e5e5;
+    color: #444444;
+    font-size: 14px;
+}
+
+.patient-table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* ==================================
+   RESPONSIVE DESIGN
+================================== */
+
+@media (max-width: 768px) {
+
+    .doctor-layout {
+        flex-direction: column;
+    }
+
+    .doctor-sidebar {
+        width: 100%;
+    }
+
+    .doctor-sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .doctor-sidebar .logout-link {
+        margin-top: 20px;
+    }
+
+    .doctor-overview-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .patient-queue {
+        overflow-x: auto;
+    }
+
+    .patient-table {
+        min-width: 600px;
+    }
+
+}
+
+
+
+
+/* ==================================
+   LAB TECHNICIAN DASHBOARD
+================================== */
+
+/* Main Layout */
+
+.lab-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+
+.lab-sidebar {
+    width: 240px;
+    background-color: #263b35;
+    color: white;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+.lab-sidebar h2 {
+    margin-bottom: 30px;
+    padding-left: 10px;
+}
+
+.lab-sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.lab-sidebar nav a,
+.lab-sidebar .logout-link {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.lab-sidebar nav a:hover,
+.lab-sidebar nav a.active {
+    background-color: #39856b;
+}
+
+.lab-sidebar .logout-link {
+    margin-top: auto;
+    background-color: #40564d;
+}
+
+/* Main Content */
+
+.lab-main {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+    background-color: #f3f6f4;
+    box-sizing: border-box;
+}
+
+/* Dashboard Heading */
+
+.lab-heading h2 {
+    color: #263b35;
+    margin-bottom: 10px;
+}
+
+.lab-heading p {
+    color: #666666;
+}
+
+/* ==================================
+   LAB DASHBOARD OVERVIEW CARDS
+================================== */
+
+.lab-overview-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.lab-overview-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #dce5df;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.lab-overview-card h3 {
+    font-size: 16px;
+    color: #555555;
+    margin-bottom: 15px;
+}
+
+.lab-overview-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #39856b;
+}
+
+/* ==================================
+   LAB REQUESTS
+================================== */
+
+.lab-requests {
+    margin-top: 35px;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #dce5df;
+    border-radius: 8px;
+}
+
+.lab-requests h2 {
+    color: #263b35;
+    margin-bottom: 8px;
+}
+
+.lab-requests p {
+    color: #777777;
+    margin-bottom: 20px;
+}
+
+/* Lab Requests Table */
+
+.lab-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.lab-table th {
+    background-color: #263b35;
+    color: white;
+    text-align: left;
+    padding: 14px;
+    font-size: 14px;
+}
+
+.lab-table td {
+    padding: 14px;
+    border-bottom: 1px solid #e5e5e5;
+    color: #444444;
+    font-size: 14px;
+}
+
+.lab-table tbody tr:hover {
+    background-color: #f0f6f2;
+}
+
+/* ==================================
+   RESPONSIVE DESIGN
+================================== */
+
+@media (max-width: 768px) {
+
+    .lab-layout {
+        flex-direction: column;
+    }
+
+    .lab-sidebar {
+        width: 100%;
+    }
+
+    .lab-sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .lab-sidebar .logout-link {
+        margin-top: 20px;
+    }
+
+    .lab-overview-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .lab-requests {
+        overflow-x: auto;
+    }
+
+    .lab-table {
+        min-width: 600px;
+    }
+
+}
+
+
+
+
+/* ==================================
+   PHARMACIST DASHBOARD
+================================== */
+
+/* Main Layout */
+
+.pharmacist-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+
+.pharmacist-sidebar {
+    width: 240px;
+    background-color: #302b3f;
+    color: white;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+.pharmacist-sidebar h2 {
+    margin-bottom: 30px;
+    padding-left: 10px;
+}
+
+.pharmacist-sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.pharmacist-sidebar nav a,
+.pharmacist-sidebar .logout-link {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.pharmacist-sidebar nav a:hover,
+.pharmacist-sidebar nav a.active {
+    background-color: #7956a8;
+}
+
+.pharmacist-sidebar .logout-link {
+    margin-top: auto;
+    background-color: #51465f;
+}
+
+/* Main Content */
+
+.pharmacist-main {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+    background-color: #f6f4f8;
+    box-sizing: border-box;
+}
+
+/* Dashboard Heading */
+
+.pharmacist-heading h2 {
+    color: #302b3f;
+    margin-bottom: 10px;
+}
+
+.pharmacist-heading p {
+    color: #666666;
+}
+
+/* ==================================
+   PHARMACIST OVERVIEW CARDS
+================================== */
+
+.pharmacist-overview-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.pharmacist-overview-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #e1dce8;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.pharmacist-overview-card h3 {
+    font-size: 16px;
+    color: #555555;
+    margin-bottom: 15px;
+}
+
+.pharmacist-overview-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #7956a8;
+}
+
+/* ==================================
+   MEDICINE INVENTORY
+================================== */
+
+.medicine-inventory {
+    margin-top: 35px;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #e1dce8;
+    border-radius: 8px;
+}
+
+.medicine-inventory h2 {
+    color: #302b3f;
+    margin-bottom: 8px;
+}
+
+.medicine-inventory p {
+    color: #777777;
+    margin-bottom: 20px;
+}
+
+/* Medicine Table */
+
+.medicine-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.medicine-table th {
+    background-color: #302b3f;
+    color: white;
+    text-align: left;
+    padding: 14px;
+    font-size: 14px;
+}
+
+.medicine-table td {
+    padding: 14px;
+    border-bottom: 1px solid #e5e5e5;
+    color: #444444;
+    font-size: 14px;
+}
+
+.medicine-table tbody tr:hover {
+    background-color: #f6f2fa;
+}
+
+/* ==================================
+   RESPONSIVE DESIGN
+================================== */
+
+@media (max-width: 768px) {
+
+    .pharmacist-layout {
+        flex-direction: column;
+    }
+
+    .pharmacist-sidebar {
+        width: 100%;
+    }
+
+    .pharmacist-sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .pharmacist-sidebar .logout-link {
+        margin-top: 20px;
+    }
+
+    .pharmacist-overview-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .medicine-inventory {
+        overflow-x: auto;
+    }
+
+    .medicine-table {
+        min-width: 650px;
+    }
+
+}
+
+
+
+/* =====================================
+   HOME PAGE - GENERAL
+===================================== */
+
+.home-page {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+.home-page * {
+    box-sizing: border-box;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+.home-header {
+    width: 100%;
+    min-height: 76px;
+    padding: 10px 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #e87508;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-area img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.logo-area h1 {
+    margin: 0;
+    font-size: clamp(20px, 2.5vw, 35px);
+    color: #263238;
+}
+
+
+/* Navigation */
+
+.home-header nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.home-header nav a {
+    text-decoration: none;
+    color: #222222;
+    font-size: 17px;
+    font-weight: 500;
+    padding: 10px 14px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.home-header nav a:hover,
+.home-header nav a.active {
+    background-color: white;
+    color: #d85d08;
+}
+
+
+/* Mobile menu button */
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 27px;
+    cursor: pointer;
+    color: #263238;
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 550px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 60px 5%;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.88),
+            rgba(255, 255, 255, 0.65),
+            rgba(255, 255, 255, 0.12)
+        ),
+        url("../images/hospital-bg (2).png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content h2 {
+    color: #df710b;
+    font-size: clamp(30px, 4vw, 48px);
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #292929;
+    font-size: clamp(16px, 2vw, 20px);
+    line-height: 1.7;
+}
+
+
+/* Login Button */
+
+.login-btn {
+    display: inline-block;
+    margin-top: 20px;
+
+    padding: 15px 30px;
+
+    background-color: #c52b19;
+    color: white;
+
+    text-decoration: none;
+    font-size: 17px;
+
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #982014;
+    transform: translateY(-2px);
+}
+
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.about {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.about h2 {
+    color: #df710b;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 950px;
+    margin: auto;
+
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333333;
+}
+
+
+/* =====================================
+   FEATURES SECTION
+===================================== */
+
+.features {
+    padding: 55px 5%;
+    text-align: center;
+    background-color: #f5f7f8;
+}
+
+.features h2 {
+    color: #df710b;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.features-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.feature-card {
+    flex: 1 1 220px;
+    max-width: 300px;
+
+    padding: 28px 20px;
+
+    background-color: white;
+    border-radius: 10px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card h3 {
+    color: #d86a0a;
+    font-size: 20px;
+}
+
+.feature-card p {
+    color: #555555;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.home-footer {
+    background-color: #263238;
+    color: white;
+
+    text-align: center;
+    padding: 20px;
+}
+
+.home-footer p {
+    margin: 0;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .home-header {
+        padding: 12px 18px;
+    }
+
+    .logo-area h1 {
+        font-size: 23px;
+    }
+
+    .home-header nav {
+        gap: 8px;
+    }
+
+    .home-header nav a {
+        font-size: 15px;
+        padding: 9px;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 650px) {
+
+    .home-header {
+        position: relative;
+        flex-wrap: wrap;
+    }
+
+    .logo-area {
+        gap: 10px;
+    }
+
+    .logo-area img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .logo-area h1 {
+        font-size: 17px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .home-header nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 5px;
+        padding-top: 12px;
+    }
+
+    .home-header nav.active {
+        display: flex;
+    }
+
+    .home-header nav a {
+        text-align: center;
+        padding: 12px;
+    }
+
+    .hero {
+        min-height: 440px;
+        padding: 35px 22px;
+
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content h2 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .about {
+        padding: 40px 22px;
+    }
+
+    .about h2,
+    .features h2 {
+        font-size: 28px;
+    }
+
+    .about p {
+        font-size: 16px;
+    }
+
+    .features-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+}
+
+
+
